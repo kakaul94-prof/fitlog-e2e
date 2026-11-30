@@ -121,3 +121,8 @@ it would for an independent QA team.
 - Visual regression snapshots, API contract tests.
 - Data-driven expansion: multiple meals/serving sizes per flow, macro-target
   assertions, strength goals + progression suggestions.
+
+## License
+
+Copyright (c) 2026 Karan Kaul. All rights reserved. The code is public for portfolio viewing only
+and is not open source; see [LICENSE](LICENSE).
